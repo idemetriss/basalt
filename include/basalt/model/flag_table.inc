@@ -1,5 +1,5 @@
 // Written by tools/flags/gen.py from data/flags.toml: edit the table and run it again.
-// table sha256 17b4cf538954e750a9c068b87a7d3cb72f65f359eb0ce8126f39f9326ea137fc
+// table sha256 e6c13eff4344190543c5e0114282b049f9126eb72aeede3eeddc50372f77a9f1
 // models sha256 8da994fe0592292e7c7495e7cb43c620003b2486c91f23dd4f61484972a11b07
 //
 // BASALT_FLAG(id, name, kind, common, eq, models, min_models, min, choices, error, area)
@@ -84,6 +84,10 @@ BASALT_FLAG(kv_pool, "--kv-pool", Custom, true, false, 0x0, 0x0, 0, "", "", "bas
 BASALT_FLAG(kv_resident, "--kv-resident", Custom, false, false, 0x60d, 0x0, 0, "", "", "basalt")
 BASALT_FLAG(late_edit_checkpoint, "--late-edit-checkpoint", Switch, false, false, 0x600, 0x0, 0, "", "", "basalt")
 BASALT_FLAG_COMMAND(list_flags, "--list-flags")
+BASALT_FLAG(loop_adapter, "--loop-adapter", String, false, false, 0x1, 0x0, 0, "", "", "basalt")
+BASALT_FLAG(loop_cd_omega, "--loop-cd-omega", F64, false, false, 0x1, 0x0, 0, "", "", "basalt")
+BASALT_FLAG(loop_cd_ref, "--loop-cd-ref", Choice, false, false, 0x1, 0x0, 0, "prev|first", "--loop-cd-ref: prev or first, got '{value}'", "basalt")
+BASALT_FLAG(loop_passes, "--loop-passes", Int, false, false, 0x1, 0x0, 0, "", "", "basalt")
 BASALT_FLAG(max_context, "--max-context", I64, true, false, 0x0, 0x0, 0, "", "", "basalt")
 BASALT_FLAG(max_new, "--max-new", I64, true, false, 0x0, 0x0, 0, "", "", "basalt")
 BASALT_FLAG(max_running, "--max-running", Int, true, false, 0x140, 0x7ff, 0, "", "", "basalt")
